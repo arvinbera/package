@@ -1,0 +1,16 @@
+{
+    "name": "yourvendor/paymentmanager",
+    "description": "This is just a test",
+    "type": "package",
+    "autoload": {
+        "psr-4": {
+            "Yourvendor\\Paymentmanager\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Arvin Bera"
+        }
+    ],
+    "require": {}
+}
